@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealProof — Real Black Friday 2026 deals, checked</title>
+<meta name="description" content="63 real Black Friday 2026 deals, each checked against a named source on 27 Nov 2026. Real cuts only — no inflated compare-at prices.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Black Friday 2026 · checked 27 Nov 2026, 20:00 UTC</p>
+    <h1>Deal<span>Proof</span></h1>
+    <p class="tagline">Real Black Friday deals only. Every price on this page was read from a named source on 27 Nov 2026 — sale price and usual price both shown, discount computed from them, and a verdict that says whether it is actually a deal.</p>    <div class="stats">
+      <div class="stat"><span class="num" id="stat-deals">–</span><span class="lbl">deals checked</span></div>
+      <div class="stat"><span class="num" id="stat-saved">–</span><span class="lbl">total savings</span></div>
+      <div class="stat"><span class="num" id="stat-lows">–</span><span class="lbl">record lows</span></div>
+      <div class="stat"><span class="num" id="stat-strong">–</span><span class="lbl">strong prices</span></div>
+      <div class="stat"><span class="num" id="stat-stores">–</span><span class="lbl">stores</span></div>
+      <div class="stat"><span class="num" id="stat-cats">–</span><span class="lbl">categories</span></div>
+      <div class="stat"><span class="num" id="stat-deep">–</span><span class="lbl">deepest cut</span></div>
+    </div>
+    <p class="how">How we check: a deal only lists when the source shows both prices. TRUE LOW = the source called it a record or all-time low. STRONG = a cut of 35% or more, or $200+ saved. SOLID = a real 15–34% cut. ROUTINE = a small cut, and we say so. 83% of Black Friday prices are no cheaper than outside the sale — this page filters them out.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="detail"></div>
+  <div id="main-list">
+    <section class="filters" aria-label="Find a deal">
+      <input id="q" type="search" placeholder="Search a product…" aria-label="Search products">
+      <select id="category" aria-label="Category"></select>
+      <select id="store" aria-label="Store"></select>
+      <select id="mindisc" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="20">At least 20% off</option>
+        <option value="30">At least 30% off</option>
+        <option value="40">At least 40% off</option>
+        <option value="50">At least 50% off</option>
+      </select>
+      <select id="verdict" aria-label="Verdict">
+        <option value="all">Any verdict</option>
+        <option value="true-low">True low only</option>
+        <option value="strong">Strong only</option>
+        <option value="solid">Solid only</option>
+        <option value="routine">Routine only</option>
+      </select>
+      <select id="sort" aria-label="Sort by">
+        <option value="discount">Biggest discount</option>
+        <option value="saved">Biggest saving</option>
+        <option value="score">Best deal score</option>
+        <option value="price">Lowest price</option>
+      </select>
+      <button id="reset" type="button">Reset</button>
+    </section>
+    <p id="count" class="count"></p>
+
+    <h2 class="section-h">Same product, two prices</h2>
+    <p class="section-sub">The same item is not the same price everywhere. We checked the big-ticket items at more than one store.</p>
+    <div id="compare"></div>
+
+    <h2 class="section-h">All deals, biggest discount first</h2>
+    <div id="grid" class="grid"></div>
+    <footer class="foot">
+      <p>Sources: BeeBulletin (Best Black Friday Deals 2026 Right Now), GameGavel (The Only Deals Worth Buying), Good Housekeeping (40 Best Black Friday Deals on Amazon), Popular Science (200+ Amazon Black Friday deals), Houston News Network Black Friday ads, TradingView / Benzinga tech deals, Passion for Savings Walmart Black Friday ad — all read 27 Nov 2026. Prices can change; the store page is the final word.</p>
+      <p>DealProof is an independent check of published Black Friday prices. It is not affiliated with Amazon, Best Buy, Walmart, Target, Costco, Newegg, or any store named here.</p>
+    </footer>
+  </div>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
